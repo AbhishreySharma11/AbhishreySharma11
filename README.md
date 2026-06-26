@@ -1,8 +1,7 @@
 ## Hi there 👋
 I AM ABHISHREY SHARMA 
 CURRENTLY PURSUING BTECH CSE CORE IN VIT BHOPAL UNIVERSITY 2025 BATCH
-I HOPE AND TARGET TO LEARN COMPUTER LANGUAGES SUCH AS C++ , SQL, WEB DEVELOPMENT AND MANY MORE.
-
+Aspiring Software Engineer and web developer 
 <!--
 **AbhishreySharma11/AbhishreySharma11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
